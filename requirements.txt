@@ -1,0 +1,7 @@
+Django
+djangorestframework
+psycopg2
+redis
+celery
+channels
+django-cors-headers
